@@ -1,0 +1,57 @@
+html {
+  scroll-behavior: smooth; /* smooth scrolling */
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #333;
+  color: #fff;
+  padding: 10px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+header h1 { margin: 0; }
+nav ul {
+  list-style: none;
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+}
+section {
+  padding: 100px 20px;
+  min-height: 100vh;
+}
+button {
+  background: orange;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: darkorange;
+}
+form input, form textarea {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+}
